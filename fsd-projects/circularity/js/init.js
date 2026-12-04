@@ -28,18 +28,17 @@ var init = function (window) {
         function drawCircle(){
            var circle = draw.randomCircleInArea(canvas, true, true, "#999", 2);
 physikz.addRandomVelocity(circle, canvas, 5, 5);
-view.addChild(circles);
-circles.push(circles);
+view.addChild(circle);
+circles.push(circle);
         }
-        view(circles)
-
 
         // TODO 3 : Call the drawCircle() function
         drawCircle();
          drawCircle();
- drawCircle();
- drawCircle();
- drawCircle();
+          drawCircle();
+           drawCircle();
+            drawCircle();
+             
 
 
 
@@ -60,14 +59,27 @@ circles.push(circles);
         */
         function update() {
             // TODO 4 : Update the position of each circle using physikz.updatePosition()
+           
+            physikz.updatePosition(circle[0])
+            physikz.updatePosition(circle[1])
+             physikz.updatePosition(circle[2])
+              physikz.updatePosition(circle[3])
+ physikz.updatePosition(circle[4])
+
+
 
             
             // TODO 5 : Call game.checkCirclePosition() on your circles
+            game.checkCirclePosition(0)
+              game.checkCirclePosition(1)
+                game.checkCirclePosition(2)
+                  game.checkCirclePosition(3)
+                    game.checkCirclePosition(4)
            
 
             // TODO 8 / TODO 9 : Iterate over the array
            
-            
+        
         }
     
         /* 
